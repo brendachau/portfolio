@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+        <div class="popup">
+            <button id="close">&times;</button>
+            <p>Please open this page in full screen mode! <br>I, unfortunately, have not incorporated mobile viewport.</p>
+            <pre>
+                ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡀⠀⠀⠀⠀
+                ⠀⠀⠀⠀⢀⡴⣆⠀⠀⠀⠀⠀⣠⡀⠀⠀⠀⠀⠀⠀⣼⣿⡗⠀⠀⠀⠀
+                ⠀⠀⠀⣠⠟⠀⠘⠷⠶⠶⠶⠾⠉⢳⡄⠀⠀⠀⠀⠀⣧⣿⠀⠀⠀⠀
+                ⠀⠀⣰⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣤⣤⣤⣤⣤⣿⢿⣄⠀⠀⠀⠀
+                ⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⠀⠀⠀⠀⠀⠀⠙⣷⡴⠶⣦
+                ⠀⠀⢱⡀⠀⠉⠉⠀⠀⠀⠀⠛⠃⠀⢠⡟⠀⠀⠀⢀⣀⣠⣤⠿⠞⠛⠋
+                ⣠⠾⠋⠙⣶⣤⣤⣤⣤⣤⣀⣠⣤⣾⣿⠴⠶⠚⠋⠉⠁⠀⠀⠀⠀⠀⠀
+                ⠛⠒⠛⠉⠉⠀⠀⠀⣴⠟⢃⡴⠛⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                ⠀⠀⠀⠀⠀⠀⠀⠀⠛⠛⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+            </pre>
+            <a id="popup-a" href="#">(｡﹏｡")</a>
+        </div>
+
+        <div class="wrapper">
+            <!-- nav bar -->
+            <div class="navbar">
+                <a id="signature2" href="#wrapper" class="active"><img src="images/sign.png" width="170px" height="70px"></a>
+                <div id="myLinks">
+                    <a id="active" href="Brenda Chau Resume.pdf">RESUME</a>
+                    <a href="#extra">EDUCATION</a>
+                    <a href="#volunteer">VOLUNTEER</a>
+                    <a href="#project">PROJECTS</a>
+                    <a id="contact" href="#profile">CONTACT</a> 
+                </div>
+                
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                    <div class="menuIcon" onclick="menuAnimation(this)">
+                        <div class="menu1"></div>
+                        <div class="menu2"></div>
+                        <div class="menu3"></div>
+                    </div>   
+                </a>
+            </div>
+            <!-- mobile navbar -->
+            <div class="mobilenav">
+                <a id="signature" href="#wrapper" class="active"><img src="images/sign.png" width="170px" height="70px"></a>
+                <div id="myLinks2">
+                    <a id="active" href="Resume.pdf">RESUME</a>
+                    <a href="#extra">EDUCATION</a>
+                    <a href="#volunteer">VOLUNTEER</a>
+                    <a href="#project">PROJECTS</a>
+                    <a href="#profile">CONTACT</a> 
+                </div>
+                
+                <a href="javascript:void(0);" class="icon" onclick="myFunction2()">
+                    <div class="menuIcon" onclick="menuAnimation2(this)">
+                        <div class="menu1"></div>
+                        <div class="menu2"></div>
+                        <div class="menu3"></div>
+                    </div>   
+                </a>
+            </div>
+
+            <section class="intro2 show-animate"> 
+                <img src="images/bottom2.png" id="bottom">
+                <img src="images/elk-3350709_1280.png" width="250px" height="275px" id="elk">
+                <h1 class="animate">Hi! I'm <span class="input"></span></h1>
+                <p class="animate fadeIn">Thanks for clicking on my website! You can learn more about me below.</p>
+            </section> 
+        </div>   
+
+        <div class="container">
+            <div id="profile">
+                <div class="profileInfo">
+                    <div class="front">
+                        <h2>Brenda Chau</h2>
+                        <p><i class="fa-solid fa-location-dot"></i> Las Vegas, NV<br></p>
+                        <button>Contact Me -&gt;</button>
+                    </div> 
+                    <div class="back">
+                        <h2>Brenda <span>Chau</span></h2>
+                        <p>I recently graduated from College of Southern Nevada with an Associate of Applied Science in Web Development on May 2024. I'm currently continuing my education at UNLV to pursue a Bachelor of Science in Business Administration in Information Systems. I coded this website to showcase some of the skills I've develop throughout my academic years, in addition to challenging myself.</p>
+                        <p>Feel free to contact me using the preferred methods or the socials below.</p>
+                        <div class="row">
+                            <div class="col">
+                                <a href="tel:+7256664482"><i class="fa fa-phone"></i></a>
+                            </div>
+                            <div class="col">
+                                <a href="mailto:brendxss@gmail.com"><i class="fa fa-envelope"></i></a>
+                            </div>
+                            <div class="col">
+                                <a href="https://www.linkedin.com/in/brendachau5"><i class="fa fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col2">
+                <section class="card show-animate card1 caption">
+                    <h5 class="animate">HTML/CSS</h5>
+                </section>
+                <section class="card card2 caption">
+                    <h5 class="animate">JavaScript</h5>
+                </section>
+                 <section class="card card3 caption">
+                    <h5 class="animate">Python</h5>
+                </section>
+                <section class="card card4 caption">
+                    <h5 class="animate">PHP</h5>
+                </section>
+            </div>
+        </div>
+
+        <svg id="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgb(56, 73, 128)" fill-opacity="1" d="M0,160L48,149.3C96,139,192,117,288,133.3C384,149,480,203,576,213.3C672,224,768,192,864,160C960,128,1056,96,1152,101.3C1248,107,1344,149,1392,170.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>
+        <div id="skill-title">
+            <h2>SKILLS.</h2>            
+        </div>
+        <svg id="wave2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgb(56, 73, 128)" fill-opacity="1" d="M0,160L48,149.3C96,139,192,117,288,133.3C384,149,480,203,576,213.3C672,224,768,192,864,160C960,128,1056,96,1152,101.3C1248,107,1344,149,1392,170.7L1440,192L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path></svg>
+
+
+        <div class="skills">
+            <div class="center">
+                <div class="skill" id="skill1"></div>
+                <div class="skill" id="skill2"></div>
+                <div class="skill" id="skill3"></div>
+                <div class="skill" id="skill4"></div>
+            </div>
+            
+        </div>
+
+
+        <div id="extra">
+            <h1 id="extracurricular">EXTRACURRICULAR</h1><br>
+            <div id="year">
+                <h3>Junior & Senior Year </h3>
+                <p><i class="fa fa-calendar"></i> 2019-2020</p>
+                    <li>Jr. Varsity Flag Football</li>
+                    <li>Intermediate Orchestra</li>
+            </div> 
+            <div id="year">
+                <h3>Sophomore Year </h3>
+                <p><i class="fa fa-calendar"></i> 2018</p>
+                    <li>Varsity Soccer</li>
+                    <li>Jr. Varsity Flag Football</li>
+                    <li>Long Distance Track
+                        <ul>
+                            <li id="li-indent">Intramurals</li>
+                        </ul>
+                    </li>
+                    <li>Advanced Orchestra</li>
+            </div>
+            <div id="year">
+                <h3>Freshman Year </h3>
+                <p><i class="fa fa-calendar"></i> 2017</p>
+                    <li>Jr. Varsity Soccer</li>
+                    <li>Freshman Flag Football</li>
+                    <li>Long Distance Track
+                        <ul>
+                            <li id="li-indent">Intramurals</li>
+                        </ul>
+                    </li>
+                    <li>Intermediate Orchestra</li>
+            </div>
+        </div>
+
+        <div id="education">
+            <h1>EDUCATION</h1><br>
+            <div id="school">
+                <h3>College of Southern Nevada</h3>
+                <p><i class="fa fa-calendar"></i> 2021-2024</p>
+                    <li>Associate of Applied Science: <br>CIT in Web Development</li>
+                    <li>3.7-3.9 GPA</li> 
+                    <li>Dean's Honor List</li>
+                    <li>Office2019: Microsoft Office Specialist: <br>Excel Associate Certifcation</li>
+            </div>
+            <div id="school">
+                <h3>Durango High School</h3>
+                <p><i class="fa fa-calendar"></i> 2019-2021</p>
+                    <li>College and Career Readiness Diploma</li>
+                    <li>3.75 GPA</li>
+                    <li>AP Courses</li>
+            </div>
+            <div id="school">
+                <h3>Ed w. Clark High School</h3>
+                <p><i class="fa fa-calendar"></i> 2017-2018</p>
+                    <li>3.7-3.8 GPA</li>
+                    <li>AP & Honor Courses</li>
+            </div>
+        </div>
+
+
+        <section id="volunteer">
+            <section class="parallaxPic">
+                <div class="parallaxText">
+                    <h1><img src="images/volunteer.png" width="600px" height="140px" id="parallaxTitle"></h1>
+                </div>
+            </section>
+            <h2>Responsibilities</h2>
+            <p>I volunteered at Opportunity Village's Magical Forest and their dedicated thrift store assisting with guests services, merchandise organization, and store maintenance. At Magical Forest, I provided guests with directions and was responsbile for maintaining a safe environment by ensuring they remained behind the designated gate arm as the train approached. I primarily volunteered at the thrift store, where I restocked and organized clothing by department, category, and color. I reguarly performed routine merchandise <i style="color: black">recovery</i> by returning misplaced clothes back onto the racks and picking items up from the sales floor. Occasionally, I was placed in the electronics and sporting goods department where I organized the shelves, presenting a accessible display for the customers. I also helped customers with questions regarding the daily discount color and/or directing them to an employee who could assist them with completing their transaction.</p>
+        </section> 
+
+
+        <div id="project">
+            <a href="dvshop/index.html">
+                <div class="triangle reveal"></div>
+            </a>
+            <a href="NutrifitWorld/home.html">
+                <div class="square reveal"></div>
+            </a>
+
+            <button class="square2 reveal" onclick="redirect2()"></button>
+
+            <div class="square3 reveal">
+                <h1>Project(s) I've Worked On</h1>
+                <p style="margin-top: 32px;">For my final project in CIT152, I had the opportunity to redesign NutriFitWorld, a website owned by a friend of my professor. I retained much of the original website's wording and overall layout ensuring her personality was not compromised, while improving its visual presentation, navigation, and overall user experience.</p>
+                <p style="padding-top: 8px;">Additionally, I independently challenged myself to redesign an e-commerce website created by one of my favorite Youtubers, Dustin Vuong. After exploring the original website, I saw an opportunity to improve its design and functionality while adding some creativity. I used this personal project to further develop my web development skills and explore how to I could create a better, visually appealing, and user-friendly shopping experience.</p>
+                <br>
+                <p style="border-top: 2px wavy black; padding-top: 5px;">If you'd like to compare both webpages, the original NutriFitWorld website can be found by clicking on the <i>NutriFit square!</i></p>
+                <p style="padding-top: 3px;">- My redesigned version of NutriFitWorld is located on the <i>laptop image.</i></p>  
+                <p style="padding-top: 3px;">- My redesigned e-commerce version is located on the <i>green triangle below</i> and the <u><a href="https://dustinvuong.com" style="text-decoration: none">original website can be found here.</a></u></p>  
+            </div>
+        </div>
+
+        <script src="https://kit.fontawesome.com/877d2cecdc.js" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
